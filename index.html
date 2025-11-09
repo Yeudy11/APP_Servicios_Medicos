@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APP de Servicios Médicos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>APP de Servicios Médicos</h1>
+        <p>Gestión de Emergencias, Urgencias y Otros Servicios</p>
+    </header>
+
+    <div class="tabs">
+        <button class="tab-button active" data-tab="emergencia">Emergencia</button>
+        <button class="tab-button" data-tab="urgencia">Urgencia</button>
+        <button class="tab-button" data-tab="otros">Otros</button>
+    </div>
+
+    <section id="emergencia" class="tab-content active">
+        <h2>Emergencia</h2>
+        <form>
+            <label>Nombre del Paciente:</label>
+            <input type="text" placeholder="Escribe el nombre del paciente">
+
+            <label>Motivo de Activación:</label>
+            <input type="text" placeholder="Describe el motivo">
+
+            <label>Dirección:</label>
+            <input type="text" placeholder="Dirección del paciente">
+
+            <label>Referencia:</label>
+            <input type="text" placeholder="Referencia del lugar">
+
+            <label>Número de Contacto:</label>
+            <input type="tel" placeholder="Teléfono de contacto">
+
+            <label>Centro Médico Receptor:</label>
+            <input type="text" placeholder="Nombre del centro médico">
+
+            <label>Médico Tratante:</label>
+            <input type="text" placeholder="Nombre del médico">
+
+            <label>Notas sobre el paciente:</label>
+            <textarea placeholder="Observaciones adicionales"></textarea>
+
+            <button type="submit">Guardar Emergencia</button>
+        </form>
+    </section>
+
+    <section id="urgencia" class="tab-content">
+        <h2>Urgencia</h2>
+        <form>
+            <label>Nombre del Paciente:</label>
+            <input type="text">
+
+            <label>Hora de Recogida:</label>
+            <input type="time">
+
+            <label>Motivo de Activación:</label>
+            <input type="text">
+
+            <label>Dirección:</label>
+            <input type="text">
+
+            <label>Referencia:</label>
+            <input type="text">
+
+            <label>Número de Contacto:</label>
+            <input type="tel">
+
+            <label>Centro Médico Receptor:</label>
+            <input type="text">
+
+            <label>Médico Tratante:</label>
+            <input type="text">
+
+            <label>Notas sobre el paciente:</label>
+            <textarea></textarea>
+
+            <button type="submit">Guardar Urgencia</button>
+        </form>
+    </section>
+
+    <section id="otros" class="tab-content">
+        <h2>Otros Servicios</h2>
+        <form>
+            <label>Nombre del Paciente:</label>
+            <input type="text">
+
+            <label>Hora de Recogida:</label>
+            <input type="time">
+
+            <label>Motivo de Activación:</label>
+            <input type="text" placeholder="Consulta médica, egreso, estudios, etc.">
+
+            <label>Dirección:</label>
+            <input type="text">
+
+            <label>Referencia:</label>
+            <input type="text">
+
+            <label>Llegada:</label>
+            <input type="time">
+
+            <label>Número de Contacto:</label>
+            <input type="tel">
+
+            <label>Destino:</label>
+            <input type="text" placeholder="Hacia dónde irá">
+
+            <label>Notas sobre el paciente:</label>
+            <textarea></textarea>
+
+            <button type="submit">Guardar Servicio</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
